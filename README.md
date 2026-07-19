@@ -7,7 +7,7 @@
 ### 🎓 About Me
 
 * 🎓 Computer Science student
-* 📚 Currently learning **PHP, MySQL, and OOP**
+* 📚learning **PHP, MySQL,oop, and laravel**
 * 🔭 Practicing backend development through real projects
 * 🌱 Interested in **Laravel Framework**
 * 💼 Looking for **Backend Internship (Trainee)**
